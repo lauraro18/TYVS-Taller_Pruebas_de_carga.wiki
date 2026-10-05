@@ -1,6 +1,6 @@
 # Pruebas de carga y rendimiento — Registraduría
 
-**Curso:** Testing y Validación de Software · **Equipo:** [Nombre del equipo] · **Integrantes:** [Integrantes]
+**Curso:** Testing y Validación de Software  · **Integrantes:** Laura Sofia Rodriguez Gonzalez
 
 ## El sistema
 
